@@ -14,11 +14,10 @@
 
 * Here are a few wads that I wanted to use for this project.
 1. 2kell
-2. bigblue
-3. doom3_tex
-
 ![apocwad](https://github.com/TanisXBlas/The-Castle-Repo/blob/main/Images/2Kell.png?raw=true)
+2. bigblue
 ![bigbluewad](https://github.com/TanisXBlas/The-Castle-Repo/blob/main/Images/bigblue.png?raw=true)
+3. doom3_tex
 ![doom3rockwad](https://github.com/TanisXBlas/The-Castle-Repo/blob/main/Images/doom3.png?raw=true)
 
 # Goals
