@@ -21,5 +21,5 @@
 ![bigbluewad](https://user-images.githubusercontent.com/57541432/136305253-77ea53b1-8d92-4b56-982f-32d0f05f028e.png)
 ![doom3rockwad](https://user-images.githubusercontent.com/57541432/136305262-68344266-6783-4c19-baf7-3dd3b2ed3cc0.png)
 
-#Goals
+# Goals
 * The goal of this level is to give the players, especially the newbies, a fair shot at learning about deathmatch while also providing an open and versatile area to fight. Since this level is inside a castle, there are a lot of rooms with multiple hallways and stairways to connect you through different areas. The main area, the one with the most space, will have more pick-ups than usual at the expense of limited cover to defend yourself from enemy fire. Since camping is discouraged in any of the rooms, you're pushed into not only learning where to go next, but also staying vigilant on the situation and exploring the rest of the castle.
