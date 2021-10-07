@@ -1,2 +1,3 @@
 Welcome to the The-Castle-Repo wiki! Below you can find more information on "The Castle of the Shadow Princess" map!
-* [Project Manifesto](http://github.com)
+* [Overview and Theme](http://github.com)
+* [2D Top-Down Map](http://github.com)
