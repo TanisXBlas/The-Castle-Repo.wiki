@@ -4,3 +4,4 @@ The next update on the "Shadow Princess' Castle" involves the development of the
 ![Greybox Progress](https://github.com/TanisXBlas/The-Castle-Repo/blob/main/Images/Greybox_Progress.png?raw=true)
 # Greybox Walkthrough
 A walkthrough is also available for viewing in order to get a feel inside the map in this stage.
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=xvHi9ohYQCo)](https://youtu.be/xvHi9ohYQCo)
