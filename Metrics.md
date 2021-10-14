@@ -1,0 +1,8 @@
+- Minimum path width - 44 Quake Units
+- Half cover height - 32 Quake Units
+- Full cover height - 56 Quake Units
+- Easy jump height - 20 Quake Units
+- Max jump height - 40 Quake Units
+- Rocket jump height - 208 Quake Units
+- Easy jump length - 52 Quake Units
+- Hard jump length - 224 Quake Units
