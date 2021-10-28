@@ -1,3 +1,5 @@
+I decided to include these Quake measurements to serve as a basis for certain parts of the map. I don't want to go over the max nor have anything less than the minimum. 
+
 - Minimum path width - 48 Quake Units
 - Half cover height - 32 Quake Units
 - Full cover height - 56 Quake Units
