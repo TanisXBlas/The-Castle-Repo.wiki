@@ -1,4 +1,5 @@
-Last week, I conducted a playtest of the "Shadow Princess' Castle" map in its current state. Based off the experiences and feedback from the playtesters, I was able to gather information on issues with the map. Then, I adjusted the map to fix these issues such as limiting dead-ends, less powerful weapons in one area, less ammo and weapons grouped together, and fixed the parkour areas to get access to weapons and armor (however, rocket jump elements will be added to the main room). Also, the lava pit room now can lead to the first floor with the addition of the dead end rooms now being connected. 
+# Playtest I
+Last week, I conducted a playtest of the "Shadow Princess' Castle" map in its current state. Based off the experiences and feedback from the playtesters, I was able to gather information on issues with the map. Some of these issues included deadends, too many pickups, not enough cover, and too much empty space.
 Here are some takeaways from the playtesters saying that although the map was fun, there was too much destruction to take in much of the maps setup. 
 # Survey Results
 ![Survey pt1](https://github.com/TanisXBlas/The-Castle-Repo/blob/main/Images/Form_Results2.png?raw=true)
