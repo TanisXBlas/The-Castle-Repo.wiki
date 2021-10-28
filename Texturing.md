@@ -10,4 +10,6 @@ I didn't want the players to feel lost in the castle since it is quite large. Be
 
 ![Texture 2](https://github.com/TanisXBlas/The-Castle-Repo/blob/main/Images/MapTexture2.png?raw=true)
 
-As you see here, the floor between the "Kitchen" and the hallway are two separate textures. In addition, I added a small strip of a different texture in-between to further highlight that these two rooms are separate. Also, I added textures on certain assets like the chair to help the player know what it is and where they are in the map.
+As you see here, the floor between the "Kitchen" and the hallway are two separate textures. In addition, I added a small strip of a different texture in-between to further highlight that these two rooms are separate. Also, I added textures on certain assets like the chair to help the player know what it is and where they are in the map. I wanted to follow the first two rules of John Romero's rules for texturing: 
+1. Always changing floor height when I wanted to change floor textures and 
+2. Using special border textures between different wall segments and doorways.
