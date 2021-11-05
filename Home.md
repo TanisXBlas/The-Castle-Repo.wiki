@@ -9,3 +9,4 @@ Welcome to the The-Castle-Repo wiki! Below you can find more information on "The
 * [Playtest III](https://github.com/TanisXBlas/The-Castle-Repo/wiki/Playtest-3)
 * [Lighting](https://github.com/TanisXBlas/The-Castle-Repo/wiki/Lighting)
 * [Texturing](https://github.com/TanisXBlas/The-Castle-Repo/wiki/Texturing)
+* [Final Map Walkthrough](https://github.com/TanisXBlas/The-Castle-Repo/wiki/Final-Map-Walkthrough)
